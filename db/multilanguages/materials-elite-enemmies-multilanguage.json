@@ -1483,5 +1483,50 @@
     "tr": "Sarmal Yaşam Çekirdeği",
     "vi": "Lõi Cành Xoắn Sinh Linh",
     "zh": "灵生盘枝心"
+  },
+  "Snowborn Heartshard": {
+    "de": "Zerbrochenes Herz aus Schnee",
+    "es": "Corazón fragmentado níveo",
+    "fr": "Cœur-fragment des neiges",
+    "id": "Snowborn Heartshard",
+    "it": "Scheggia di cuore nivea",
+    "ja": "氷雪の欠片",
+    "ko": "얼음 심장 조각",
+    "pt": "Fragmento de Coração da Neve",
+    "ru": "Осколок снежного сердца",
+    "th": "Snowborn Heartshard",
+    "tr": "Kardan Doğan Kalp Parçası",
+    "vi": "Lõi Mảnh Băng Tuyết",
+    "zh": "雪结片心"
+  },
+  "Snowborn Mirrorheart": {
+    "de": "Gespiegeltes Herz aus Schnee",
+    "es": "Corazón especular níveo",
+    "fr": "Cœur-miroir des neiges",
+    "id": "Snowborn Mirrorheart",
+    "it": "Cuore di specchio niveo",
+    "ja": "氷雪の鏡像",
+    "ko": "얼음 심장",
+    "pt": "Coração Espelhado da Neve",
+    "ru": "Снежное зеркальное сердце",
+    "th": "Snowborn Mirrorheart",
+    "tr": "Kardan Doğan Kalp Aynası",
+    "vi": "Lõi Gương Băng Tuyết",
+    "zh": "雪结镜心"
+  },
+  "Snowborn Heart of Ignorance": {
+    "de": "Unwissendes Herz aus Schnee",
+    "es": "Corazón de la ignorancia níveo",
+    "fr": "Cœur-égarement des neiges",
+    "id": "Snowborn Heart of Ignorance",
+    "it": "Cuore d'ignoranza niveo",
+    "ja": "氷雪の無明心",
+    "ko": "공허한 얼음 심장",
+    "pt": "Coração da Neve da Ignorância",
+    "ru": "Снежное сердце неведения",
+    "th": "Snowborn Heart of Ignorance",
+    "tr": "Kardan Doğan Kalbin Cehaleti",
+    "vi": "Lõi Vô Minh Băng Tuyết",
+    "zh": "雪结无明心"
   }
 }

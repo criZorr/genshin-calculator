@@ -913,5 +913,35 @@
     "tr": "Altın Eğrelti Otu",
     "vi": "Dương Xỉ Vàng",
     "zh": "金蕨"
+  },
+  "Fairy Wormwood": {
+    "de": "Feenwermut",
+    "es": "Artemisia feérica",
+    "fr": "Armoise nivéole",
+    "id": "Fairy Wormwood",
+    "it": "Assenzio fatato",
+    "ja": "フェイヨモギ",
+    "ko": "요정쑥",
+    "pt": "Absinto Feérico",
+    "ru": "Полынь альвов",
+    "th": "Fairy Wormwood",
+    "tr": "Peri Pelini",
+    "vi": "Ngải Tiên Xanh",
+    "zh": "妖精绿艾"
+  },
+  "Kristallfold": {
+    "de": "Kristallpilz",
+    "es": "Sombrillarrugada cristalina",
+    "fr": "Pli-de-cristal",
+    "id": "Kristallfold",
+    "it": "Parasole cristallino",
+    "ja": "晶石カサキノコ",
+    "ko": "수정 우산 버섯",
+    "pt": "Cogumelo de Lamelas Cristalinas",
+    "ru": "Кристаллический гриб-зонтик",
+    "th": "Kristallfold",
+    "tr": "Kristalkıvrımı",
+    "vi": "Nấm Dù Pha Lê",
+    "zh": "析晶褶伞"
   }
 }

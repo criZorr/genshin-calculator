@@ -431,8 +431,8 @@ export default function calculateData(parameter) {
     "Frostfairy Flower": 74,
     Flockingweed: 74,
     "Golden Fern": 80,
-    "Fairy Wormwood": 0,
-    Crystalfold: 0,
+    "Fairy Wormwood": 79,
+    Kristallfold: 75,
   };
 
   const boss = [
@@ -670,14 +670,14 @@ export default function calculateData(parameter) {
       ],
       [
         0.8426, 0.8779, 1.0284, 2.1821, 3.28, 3.5961, 3.912, 4.2731, 4.3634,
-        4.5442, 70,
+        4.5442, 73,
       ],
     ],
     18: [
       ["Chimeric Core", "Symbiotic Chimeric Nucleus", "Prime Chimeric Nexus"],
       [
         0.8426, 0.8779, 1.0284, 2.1821, 3.28, 3.5961, 3.912, 4.2731, 4.3634,
-        4.5442, 63,
+        4.5442, 95,
       ],
     ],
   };
@@ -936,14 +936,14 @@ export default function calculateData(parameter) {
       ["Accreted Fragment", "Accreted Mass", "Accreted Growth"],
       [
         1.3449, 1.387, 1.564, 3.2047, 4.7098, 5.0816, 5.4533, 5.8782, 5.9845,
-        6.197, 165,
+        6.197, 203,
       ],
     ],
     32: [
       ["Hollow Root of Life", "Sprout Node of Life", "Coiled Core of Life"],
       [
         2.0173, 2.0804, 2.3459, 4.8072, 7.0643, 7.6222, 8.1796, 8.817, 8.9763,
-        9.2953, 24,
+        9.2953, 20,
       ],
     ],
     33: [
@@ -954,7 +954,7 @@ export default function calculateData(parameter) {
       ],
       [
         2.0173, 2.0804, 2.3459, 4.8072, 7.0643, 7.6222, 8.1796, 8.817, 8.9763,
-        9.2953, 0,
+        9.2953, 14,
       ],
     ],
   };
