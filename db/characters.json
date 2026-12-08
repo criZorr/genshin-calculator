@@ -3297,5 +3297,61 @@
       "Active Defense: Bastion Charge",
       "Focused Fire: Lightning Salvo"
     ]
+  },
+  "130": {
+    "name": "Anastasya",
+    "name-es": "Anastasia",
+    "name-ja": "アナスターシャ",
+    "name-ko": "아나스타샤",
+    "name-ru": "Анастасия",
+    "name-zh": "安娜丝塔夏",
+    "birthday": "22-12",
+    "region": "Snezhnaya",
+    "quality": "5-stars",
+    "element": "cryo",
+    "stone": "Shivada Jade",
+    "weapon": "bow",
+    "specialty-material": "Fairy Wormwood",
+    "enemy-material": [
+      "Chimeric Core",
+      "Symbiotic Chimeric Nucleus",
+      "Prime Chimeric Nexus"
+    ],
+    "boss-material": "Shattered Stability Anchor",
+    "weekly-boss": "",
+    "domain-material": "Charity",
+    "talents": [
+      "The Dawn Beyond the Everwinter",
+      "Polestar's Divine Judgment",
+      "To the New World"
+    ]
+  },
+  "131": {
+    "name": "Danica",
+    "name-es": "Dánica",
+    "name-ja": "ダニカ",
+    "name-ko": "다니카",
+    "name-ru": "Даника",
+    "name-zh": "达妮卡",
+    "birthday": "09-04",
+    "region": "Snezhnaya",
+    "quality": "5-stars",
+    "element": "electro",
+    "stone": "Vajrada Amethyst",
+    "weapon": "claymore",
+    "specialty-material": "Flockingweed",
+    "enemy-material": [
+      "Ethereal Glimmershard",
+      "Ethereal Crystal",
+      "Ethereal Crystalscale Stone"
+    ],
+    "boss-material": "Damaged Flint",
+    "weekly-boss": "Twisted Withered Branch",
+    "domain-material": "Glory",
+    "talents": [
+      "Canon of Cleanliness",
+      "Scouring Anchor",
+      "Rite to Cleanse the World"
+    ]
   }
 }

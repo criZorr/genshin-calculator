@@ -4983,5 +4983,68 @@
       "The Frost Emperor's Lament",
       "The Frost Emperor's Farewell"
     ]
+  },
+  "253": {
+    "name": "Silverdawn",
+    "quality": "5-stars",
+    "weapon": "bow",
+    "enemy-material": [
+      "Ethereal Glimmershard",
+      "Ethereal Crystal",
+      "Ethereal Crystalscale Stone"
+    ],
+    "special-enemy-material": [
+      "Snowborn Heartshard",
+      "Snowborn Mirrorheart",
+      "Snowborn Heart of Ignorance"
+    ],
+    "domain-material": [
+      "The Frost Emperor's Revival",
+      "The Frost Emperor's Ceremony",
+      "The Frost Emperor's Lament",
+      "The Frost Emperor's Farewell"
+    ]
+  },
+  "254": {
+    "name": "Torrents of Spring",
+    "quality": "5-stars",
+    "weapon": "claymore",
+    "enemy-material": [
+      "Chimeric Core",
+      "Symbiotic Chimeric Nucleus",
+      "Prime Chimeric Nexus"
+    ],
+    "special-enemy-material": [
+      "Accreted Fragment",
+      "Accreted Mass",
+      "Accreted Growth"
+    ],
+    "domain-material": [
+      "Rise of the Pale Star Army",
+      "Muster of the Pale Star Army",
+      "Clarion of the Pale Star Army",
+      "Triumph of the Pale Star Army"
+    ]
+  },
+  "255": {
+    "name": "Blazing Lionfang",
+    "quality": "4-stars",
+    "weapon": "claymore",
+    "enemy-material": [
+      "Chimeric Core",
+      "Symbiotic Chimeric Nucleus",
+      "Prime Chimeric Nexus"
+    ],
+    "special-enemy-material": [
+      "Snowborn Heartshard",
+      "Snowborn Mirrorheart",
+      "Snowborn Heart of Ignorance"
+    ],
+    "domain-material": [
+      "Blazing Sacrificial Heart's Terror",
+      "Blazing Sacrificial Heart's Hesitance",
+      "Blazing Sacrificial Heart's Resolve",
+      "Blazing Sacrificial Heart's Splendor"
+    ]
   }
 }

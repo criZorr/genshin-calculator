@@ -485,6 +485,7 @@ export default function calculateData(parameter) {
     "Severed Tail of the Sky-Roamer",
     "Vagabond's Cracked Armor",
     "Shattered Stability Anchor",
+    "Damaged Flint",
   ];
 
   const weekBoss = [
