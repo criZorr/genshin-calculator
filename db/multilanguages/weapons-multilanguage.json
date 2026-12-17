@@ -3793,5 +3793,35 @@
     "tr": "Yıldız Yazgısı Hükmü",
     "vi": "Sắc Lệnh Tinh Tú",
     "zh": "秘星典谕"
+  },
+  "Silverdawn": {
+    "de": "Silberlicht",
+    "es": "Alba Argéntea",
+    "fr": "Aube d'argent",
+    "id": "Silverdawn",
+    "it": "Alba argentea",
+    "ja": "白銀の夜明け",
+    "ko": "은빛 백야",
+    "pt": "Aurora Prateada",
+    "ru": "Серебряный рассвет",
+    "th": "Silverdawn",
+    "tr": "Gümüş Şafak",
+    "vi": "Ngày Bạc",
+    "zh": "银昼"
+  },
+  "Torrents of Spring": {
+    "de": "Frühlingsflut",
+    "es": "Marea de la Primavera",
+    "fr": "Torrents de printemps",
+    "id": "Torrents of Spring",
+    "it": "Torrenti primaverili",
+    "ja": "春の水",
+    "ko": "봄의 파도",
+    "pt": "Maré da Primavera",
+    "ru": "Вешнее половодье",
+    "th": "Torrents of Spring",
+    "tr": "İlkbahar Selleri",
+    "vi": "Thủy Triều Mùa Xuân",
+    "zh": "春潮"
   }
 }

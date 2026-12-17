@@ -531,6 +531,9 @@ export default function calculateData(parameter) {
     "Counterfeit Resin",
     "Twisted Withered Branch",
     "Profaned Sprout",
+    "Effulgent Illusion's Armor",
+    "Effulgent Illusion's Crown",
+    "Effulgent Illusion's Essence",
   ];
 
   const special = ["The Cornerstone of Stars and Flames"];

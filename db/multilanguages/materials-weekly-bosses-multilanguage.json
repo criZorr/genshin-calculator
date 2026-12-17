@@ -643,5 +643,50 @@
     "tr": "Kirlenmiş Filiz",
     "vi": "Chồi Non Báng Bổ",
     "zh": "亵渎的新芽"
+  },
+  "Effulgent Illusion's Armor": {
+    "de": "Rüstung der lichtdurchfluteten Illusion",
+    "es": "Armadura de la ilusión refulgente",
+    "fr": "Armure de l'illusion éclatante",
+    "id": "Effulgent Illusion's Armor",
+    "it": "Armatura dell'illusione fulgida",
+    "ja": "光溢れる幻影の鎧",
+    "ko": "빛나는 환상의 갑주",
+    "pt": "Armadura da Ilusão Radiante",
+    "ru": "Доспехи сияющей иллюзии",
+    "th": "Effulgent Illusion's Armor",
+    "tr": "Işıltılı Yanılsama Zırhı",
+    "vi": "Giáp Ảo Ảnh Rực Rỡ",
+    "zh": "光溢幻象的甲胄"
+  },
+  "Effulgent Illusion's Crown": {
+    "de": "Krone der lichtdurchfluteten Illusion",
+    "es": "Corona de la ilusión refulgente",
+    "fr": "Couronne de l'illusion éclatante",
+    "id": "Effulgent Illusion's Crown",
+    "it": "Corona dell'illusione fulgida",
+    "ja": "光溢れる幻影の冠",
+    "ko": "빛나는 환상의 왕관",
+    "pt": "Coroa da Ilusão Radiante",
+    "ru": "Венец сияющей иллюзии",
+    "th": "Effulgent Illusion's Crown",
+    "tr": "Işıltılı Yanılsama Tacı",
+    "vi": "Vương Miện Ảo Ảnh Rực Rỡ",
+    "zh": "光溢幻象的冠冕"
+  },
+  "Effulgent Illusion's Essence": {
+    "de": "Essenz der lichtdurchfluteten Illusion",
+    "es": "Esencia de la ilusión refulgente",
+    "fr": "Essence de l'illusion éclatante",
+    "id": "Effulgent Illusion's Essence",
+    "it": "Essenza dell'illusione fulgida",
+    "ja": "光溢れる幻影の根源",
+    "ko": "빛나는 환상의 근원",
+    "pt": "Essência da Ilusão Radiante",
+    "ru": "Сущность сияющей иллюзии",
+    "th": "Effulgent Illusion's Essence",
+    "tr": "Işıltılı Yanılsama Özü",
+    "vi": "Nguồn Gốc Ảo Ảnh Rực Rỡ",
+    "zh": "光溢幻象的根源"
   }
 }

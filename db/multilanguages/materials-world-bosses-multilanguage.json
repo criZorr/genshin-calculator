@@ -733,5 +733,20 @@
     "tr": "Kırılan İstikrar Çapası",
     "vi": "Mỏ Neo Ổn Định Vỡ Nát",
     "zh": "破碎的稳定锚"
+  },
+  "Damaged Flint": {
+    "de": "Beschädigter Feuerstein",
+    "es": "Sílex dañado",
+    "fr": "Silex endommagé",
+    "id": "Damaged Flint",
+    "it": "Selce danneggiata",
+    "ja": "欠けた燧石",
+    "ko": "부서진 부싯돌",
+    "pt": "Sílex Danificado",
+    "ru": "Повреждённый кремень",
+    "th": "Damaged Flint",
+    "tr": "Hasarlı Çakmak Taşı",
+    "vi": "Tảng Đá Vỡ",
+    "zh": "破损的燧石"
   }
 }
